@@ -1,0 +1,13 @@
+9977fc8cc83b21bd59f4688cc1d6bf98  ./ac3dts/README.md
+d6f886b011a1e5187dff5a00a7a3b92c  ./.gitattributes
+0b1676259a4f446f30620bb550b4ffdb  ./.gitignore
+3d69ca4dc5ee2ac58aa7e55a05322948  ./README.md
+afb16e8edeed65e8bf46e293149e7771  ./reference/README.md
+84dc7cf1b6d86159c712bee068189099  ./root/install.sh
+183597f67e5f806d04cc7d0e2fb5902b  ./root/rootd
+b43d9ddb100450a945f41956d4cd6d65  ./root/rootd.c
+3d82a2999f5744d3829746f6330e2a9b  ./root/rootd.rc
+7220e6034c8c1462e423f3cbec5937d2  ./root/su
+119f04515849c99a54abd106d4732354  ./root/su.c
+2b535da6e967c8a7b286086a23bcfd06  ./test/ac3_test.mkv
+a026e62e39c91f37a257242690a0e8fa  ./test/dts_test.mkv

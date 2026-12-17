@@ -1,0 +1,4 @@
+# Proprietary vendor firmware libraries: must be supplied locally, never committed
+ac3dts/*.so
+reference/*.so
+*.zip
